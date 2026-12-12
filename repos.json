@@ -1,0 +1,12 @@
+{
+  "default": {
+    "branches": "main"
+  },
+  "exclude": [
+    ".project",
+    "always-on-agent",
+    "claude-managed-agents",
+    "env",
+    "substrate"
+  ]
+}
