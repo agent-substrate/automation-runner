@@ -33,11 +33,11 @@ permissions: {}
 jobs:
   sweep:
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1
-    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@a05f6f2057c6741ceb96b2c166b7bb8e1c79e76e # v0.1.1
+    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@bd3d652deee742db8adbee611f463bae1ee8f306 # v0.1.2
     with:
       automation_repo: agent-substrate/github-automation
-      binary_tag: v0.1.1
-      binary_sha256: "75a0b1288326cf14061f24af883cac86f572d4f1cc3e565a96c8c7286552e679"
+      binary_tag: v0.1.2
+      binary_sha256: "83d5fc0040cf04f235e8d4c4520de1d1b165ce2e9d1d3f5cc3932bc106fd9624"
       owners_app_id: "6176653"
       since: ${{ github.event_name == 'workflow_dispatch' && inputs.since || (github.event.schedule == '17 7 * * *' && '0s' || '45m') }}
     secrets: inherit
