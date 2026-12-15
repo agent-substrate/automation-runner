@@ -26,6 +26,8 @@ on:
         default: 45m
         options:
           - 45m
+          - 4h
+          - 24h
           - 0s
 
 permissions: {}
@@ -37,11 +39,11 @@ concurrency:
 jobs:
   sweep:
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1
-    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@62883485faa8121f61584f1e36a4ce9f4f4b9566 # v0.1.4
+    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@6fd0be214a8faa21df091fc93902622e35df60b3 # v0.1.5
     with:
       automation_repo: agent-substrate/github-automation
-      binary_tag: v0.1.4
-      binary_sha256: "4eac86ff6009033bb9104f3eb422cf9d4afa95e1ac049d3c2869bf9237ad4056"
+      binary_tag: v0.1.5
+      binary_sha256: "331ead006f822098cb10f537c4667f067a554bf36135dbe65c5132878438a758"
       owners_app_id: "6176653"
       since: ${{ inputs.since }}
     secrets: inherit
