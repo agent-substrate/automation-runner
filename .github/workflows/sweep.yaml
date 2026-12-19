@@ -39,11 +39,11 @@ concurrency:
 jobs:
   sweep:
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1
-    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@28e4f3c1059bdc1ce3d3bc29100677461a8edba9 # v0.1.9
+    uses: agent-substrate/github-automation/.github/workflows/runner-sweep.yaml@fc9c65204c723001928c6a9ad122a60c9836be58 # v0.1.10
     with:
       automation_repo: agent-substrate/github-automation
-      binary_tag: v0.1.9
-      binary_sha256: "0b28f2d04bcf831b6db7c24307d8194c7e3877bb2be1c404f195667f6d774d7d"
+      binary_tag: v0.1.10
+      binary_sha256: "ed9f7f3573e411eee8be8fe7add371fc6c25b7b1b1b68b63b218dee5bca8103b"
       owners_app_id: "6176653"
       since: ${{ inputs.since }}
     secrets: inherit
